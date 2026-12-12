@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+.cxx/
+captures/
+*.apk
+*.aab
+*.log
+shot*.png
+zoom_*.png
+crop.py
+.DS_Store
